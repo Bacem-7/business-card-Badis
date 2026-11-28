@@ -44,9 +44,8 @@ const PROFILE = {
     { title: "Draft: unconfirmed service", draft: true }   // draft:true = masqué
   ],
    transformations: [
-    { before: "images/before-1.jpg", after: "images/after-1.jpg",
-      label: { en: "12 weeks", fr: "12 semaines", ar: "12 أسبوع" } },
-    { before: "images/before-2.jpg", after: "images/after-2.jpg" }
+    { before: "images/before-1.jpg", after: "images/after-1.jpg" },
+    
       
   ],
    portfolio: ["images/coach-1.jpg", "images/coach-2.jpg", "images/coach-3.jpg"],
