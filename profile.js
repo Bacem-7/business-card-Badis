@@ -13,7 +13,7 @@ const PROFILE = {
   languages: "AR · EN · FR · DE",
 
   photo: "images/photo.jpg",                 // ta photo (rectangulaire, 800x700 conseillé)
-  cv:    "cv.pdf",                           // mets ton CV (cv.pdf) à la racine; le bouton n'apparaît que si le fichier existe
+  cv:    "cv.pdf",                           // ton CV: mets le fichier cv.pdf à la racine (le bouton n'apparaît que s'il existe)
   phone:    "+21655226699",                  // appel + contact enregistré
   whatsapp: "21629669418",                   // sans le +
 
@@ -43,15 +43,18 @@ const PROFILE = {
       desc:  { en: "Programme and nutrition plan", fr: "Programme et plan nutritionnel", ar: "برنامج تدريبي وخطة تغذية" } },
     { title: "Draft: unconfirmed service", draft: true }   // draft:true = masqué
   ],
-     transformations: [
+
+  // Avant / Après (une seule paire): glisse la ligne au milieu
+  transformations: [
     { before: "images/before-1.jpg", after: "images/after-1.jpg" }
-  ],,
-   portfolio: ["images/coach-1.jpg", "images/coach-2.jpg", "images/coach-3.jpg"],
+  ],
+
+  // Photos du coach (elles défilent en glissant)
+  portfolio: ["images/coach-1.jpg", "images/coach-2.jpg", "images/coach-3.jpg"],
+
   bookText: { en: "A short chat about your goals and the best way to work together.",
               fr: "Un court échange sur vos objectifs et la meilleure façon de travailler ensemble.",
               ar: "حديث قصير عن أهدافك وأفضل طريقة للعمل معًا." },
-  qr: true,                                  // QR code (false pour masquer)
-  siteUrl: "",                               // ex: "https://badis.vercel.app" (sinon l'URL de la page)
 
   social: {
     instagram: "https://www.instagram.com/coach_badis",
