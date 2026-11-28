@@ -47,8 +47,9 @@ const PROFILE = {
     { before: "images/before-1.jpg", after: "images/after-1.jpg",
       label: { en: "12 weeks", fr: "12 semaines", ar: "12 أسبوع" } },
     { before: "images/before-2.jpg", after: "images/after-2.jpg" }
+      
   ],
-  portfolio: ["images/coach-1.jpg", "images/coach-2.jpg", "images/coach-3.jpg"],
+   portfolio: ["images/coach-1.jpg", "images/coach-2.jpg", "images/coach-3.jpg"],
   bookText: { en: "A short chat about your goals and the best way to work together.",
               fr: "Un court échange sur vos objectifs et la meilleure façon de travailler ensemble.",
               ar: "حديث قصير عن أهدافك وأفضل طريقة للعمل معًا." },
