@@ -208,7 +208,7 @@ function render(first){
   const svcs = (P.services||[]).filter(s=>!s.draft);
   h += `<section class="card reveal">${svcs.length?`<h2>${L.services}</h2><div class="svc">${svcs.map((s,i)=>`<div class="it"><b>${String(i+1).padStart(2,'0')}</b><div><strong>${esc(tx(s.title))}</strong>${tx(s.desc)?`<small>${esc(tx(s.desc))}</small>`:''}</div></div>`).join('')}</div>`:''}</section>`;
   const tr = (P.transformations||[]).filter(x => x && x.before && x.after);
-  if (tr.length) h += `<section class="card reveal"><h2>${L.ba}</h2><div class="ba-list">${tr.map(x=>`<figure class="ba"><div class="cmp"><img class="b" src="${esc(x.before)}" alt="${L.before}" loading="lazy"><img class="a" src="${esc(x.after)}" alt="${L.after}" loading="lazy"><span class="tag l">${L.before}</span><span class="tag r">${L.after}</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="${L.before} / ${L.after}"></div>${tx(x.label)?`<figcaption>${esc(tx(x.label))}</figcaption>`:''}</figure>`).join('')}</div></section>`;
+  if (tr.length) h += `<section class="card reveal"><h2>${L.ba}</h2><div class="ba-list">${tr.map(x=>`<figure class="ba"><div class="cmp"><img class="b" src="${esc(x.before)}" alt="${L.before}" loading="lazy" onerror="baFail(this)"><img class="a" src="${esc(x.after)}" alt="${L.after}" loading="lazy" onerror="baFail(this)"><span class="tag l">${L.before}</span><span class="tag r">${L.after}</span><i class="hd"></i><input type="range" min="0" max="100" value="50" aria-label="${L.before} / ${L.after}"></div>${tx(x.label)?`<figcaption>${esc(tx(x.label))}</figcaption>`:''}</figure>`).join('')}</div></section>`;
   if ((P.portfolio||[]).length) h += `<section class="card reveal"><h2>${L.portfolio}</h2><div class="car"><div class="track">${P.portfolio.map(g=>`<div class="sl">${slide(g)}</div>`).join('')}</div><span class="cnt"></span><button class="nav p" aria-label="Previous">‹</button><button class="nav n" aria-label="Next">›</button></div><div class="dots"></div></section>`;
   h += `<section class="card reveal"><h2>${L.book}</h2>${tx(P.bookText)?`<p>${esc(tx(P.bookText))}</p>`:''}
     ${P.whatsapp?`<div class="btns"><a class="btn primary" href="${wa(L.bookMsg)}" target="_blank" rel="noopener">${bi('whatsapp')}${L.bookBtn}</a></div>`:''}</section>`;
@@ -229,6 +229,7 @@ function reveal(){
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
   els.forEach(e => io.observe(e));
 }
+function baFail(el){ const s = el.closest('section'), f = el.closest('.ba'); if (f) f.remove(); if (s && !s.querySelector('.ba')) s.remove(); }
 function initCmp(){
   document.querySelectorAll('.cmp').forEach(c => {
     const r = c.querySelector('input'), set = v => c.style.setProperty('--p', v + '%');
