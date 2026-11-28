@@ -43,11 +43,9 @@ const PROFILE = {
       desc:  { en: "Programme and nutrition plan", fr: "Programme et plan nutritionnel", ar: "برنامج تدريبي وخطة تغذية" } },
     { title: "Draft: unconfirmed service", draft: true }   // draft:true = masqué
   ],
-   transformations: [
-    { before: "images/before-1.jpg", after: "images/after-1.jpg" },
-    
-      
-  ],
+     transformations: [
+    { before: "images/before-1.jpg", after: "images/after-1.jpg" }
+  ],,
    portfolio: ["images/coach-1.jpg", "images/coach-2.jpg", "images/coach-3.jpg"],
   bookText: { en: "A short chat about your goals and the best way to work together.",
               fr: "Un court échange sur vos objectifs et la meilleure façon de travailler ensemble.",
