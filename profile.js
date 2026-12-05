@@ -14,8 +14,8 @@ const PROFILE = {
 
   photo: "images/photo.jpg",                 // ta photo (rectangulaire, 800x700 conseillé)
   cv:    "cv.pdf",                           // ton CV: mets le fichier cv.pdf à la racine (le bouton n'apparaît que s'il existe)
-  phone:    "+21655226699",                  // appel + contact enregistré
-  whatsapp: "21629669418",                   // sans le +
+  phone:    "+21654206747",                  // appel + contact enregistré
+  whatsapp: "21654206747",                   // sans le +
 
   about: { en: "Gym floor coach at Oxygene Sport. Coaching since 2024, in person and online.",
            fr: "Coach de salle chez Oxygene Sport. J'entraîne depuis 2024, en présentiel et en ligne.",
