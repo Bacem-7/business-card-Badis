@@ -66,4 +66,4 @@ const PROFILE = {
 };
 
 /* (ne pas toucher) */
-if (typeof module !== "undefined") module.exports = PROFILE;
+if (typeof module !== "https://www.instagram.com/tapora_shop?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==") module.exports = PROFILE;
