@@ -456,7 +456,7 @@ function render(first){
   if (sk.length) h += `<section class="card reveal"><h2>${L.follow}</h2><div class="socg">${sk.map(k=>`<a href="${esc(soc[k])}" target="_blank" rel="noopener"><i style="background:${BR[k].bg};color:${BR[k].fg}">${bi(k)}</i>${BR[k].name}</a>`).join('')}</div></section>`;
 
   h += `<footer class="reveal"><strong>${esc(fullName)}</strong>${esc([tx(P.title), tx(P.location)].filter(Boolean).join(' · '))}<br>© ${new Date().getFullYear()}</footer>`;
-  if (P.creator) h += `<p class="credit reveal">${L.credit} <a href="https://instagram.com/${esc(P.creator)}" target="_blank" rel="noopener">${esc(P.creator)}</a></p>`;
+  if (P.creator) h += `<p class="credit reveal">${L.credit} <a href="https://www.instagram.com/tapora_shop" target="_blank" rel="noopener">@${esc(P.creator)}</a></p>`;
 
   const m = $('#card');
   m.style.setProperty('--base', first ? '1.4s' : '0s');
