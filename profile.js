@@ -57,7 +57,7 @@ const PROFILE = {
               ar: "حديث قصير عن أهدافك وأفضل طريقة للعمل معًا." },
 
   // Crédit en bas de page (laisser "" pour masquer)
-  creator: "@TAPORA",
+  creator: "tapora_shop",
 
   social: {
     instagram: "https://www.instagram.com/coach_badis",
