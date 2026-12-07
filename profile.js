@@ -56,6 +56,9 @@ const PROFILE = {
               fr: "Un court échange sur vos objectifs et la meilleure façon de travailler ensemble.",
               ar: "حديث قصير عن أهدافك وأفضل طريقة للعمل معًا." },
 
+  // Crédit en bas de page (laisser "" pour masquer)
+  creator: "tapora",
+
   social: {
     instagram: "https://www.instagram.com/coach_badis",
     threads: "", facebook: "", linkedin: "", tiktok: "", youtube: "", x: "", snapchat: "", telegram: ""
