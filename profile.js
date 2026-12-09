@@ -61,7 +61,7 @@ const PROFILE = {
 
   social: {
     instagram: "https://www.instagram.com/coach_badis",
-    threads: "", facebook: "", linkedin: "", tiktok: "", youtube: "", x: "", snapchat: "", telegram: ""
+    threads: "", facebook: "", linkedin: "", tiktok: "https://www.tiktok.com/@coach_badis?_r=1&_t=ZS-9C5ibcjX1qm", youtube: "", x: "", snapchat: "", telegram: ""
   }
 };
 
